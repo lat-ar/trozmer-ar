@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Trozmer AR Experience</title>
+    <meta charset="utf-8" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/favicon.webp"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="landing-overlay" aria-hidden="false">
+      <div class="landing-inner">
+        <div class="landing-copy">
+          <h1 class="landing-title"><span>Trozmer</span><br/><span>AR</span><br/><span>experience</span></h1>
+          <p class="landing-hashtag">#<span>innovación</span><strong>educativa</strong></p>
+        </div>
+        <div class="landing-visual">
+          <div class="particles-container" id="particles-container"></div>
+          <img src="assets/trozc.webp" alt="Trozmer Logo" class="landing-image"/>
+        </div>
+        <button id="start-experience" class="landing-cta" type="button">Start experience</button>
+      </div>
+    </div>
+
+    <div id="email-form-container" class="hidden">
+      <div id="email-form-backdrop"></div>
+      <form id="email-form">
+        <p>Antes de empezar la magia, <br> ¿A qué mail podemos enviarte una sorpresa?</p>
+        <input type="email" id="email-input" name="email" placeholder="Tu correo electrónico" required />
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
